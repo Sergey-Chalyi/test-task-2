@@ -10,7 +10,6 @@
 
 from __future__ import annotations
 
-from collections import Counter
 from typing import Iterable
 
 from sklearn.feature_extraction.text import ENGLISH_STOP_WORDS, TfidfVectorizer

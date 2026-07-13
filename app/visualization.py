@@ -67,13 +67,13 @@ def sentiment_distribution_chart(
     colors = [_SENTIMENT_COLORS[k] for k in labels]
 
     # Drop empty categories so the pie chart stays legible.
-    filtered = [(l, v, c) for l, v, c in zip(labels, values, colors) if v > 0]
+    filtered = [(lab, v, c) for lab, v, c in zip(labels, values, colors) if v > 0]
     labels, values, colors = zip(*filtered)
 
     fig, ax = plt.subplots(figsize=(6, 4))
     ax.pie(
         values,
-        labels=[l.capitalize() for l in labels],
+        labels=[lab.capitalize() for lab in labels],
         colors=colors,
         autopct="%1.1f%%",
         startangle=90,
