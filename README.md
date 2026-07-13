@@ -9,6 +9,8 @@ and rating/sentiment distributions can be rendered as PNG charts.
 Built with **FastAPI**. Sentiment uses **VADER**; keyword extraction uses
 **TF-IDF** (scikit-learn); charts use **matplotlib**.
 
+🎥 **[Watch the video demo](https://drive.google.com/file/d/1IY4K2McmpIaRzG1CHGi_gz3-zCrHF91T/view?usp=sharing)** (Google Drive).
+
 ---
 
 ## Table of contents
@@ -22,6 +24,7 @@ Built with **FastAPI**. Sentiment uses **VADER**; keyword extraction uses
 - [Testing](#testing)
 - [Deployment](#deployment)
 - [Limitations & future work](#limitations--future-work)
+- [Video demo](#video-demo)
 
 ---
 
@@ -250,5 +253,7 @@ gcloud run deploy review-api --source . --port 8000 --allow-unauthenticated
 
 ## Video demo
 
-A short screen-recording walking through setup, the `/docs` UI, an `/analysis`
-call and the generated report: **_[add link here]_**.
+A short screen recording of the API in action — collecting reviews, returning
+metrics & insights, rendering charts, downloading raw data and handling errors:
+
+▶️ **https://drive.google.com/file/d/1IY4K2McmpIaRzG1CHGi_gz3-zCrHF91T/view?usp=sharing**
